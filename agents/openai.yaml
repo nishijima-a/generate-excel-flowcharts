@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel業務フローチャート生成"
+  short_description: "Excel標準図形とコネクタで業務フローを生成"
+  default_prompt: "Use $generate-excel-flowcharts to create an editable Excel business flowchart workbook from process steps."

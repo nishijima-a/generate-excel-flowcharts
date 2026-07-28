@@ -1,0 +1,99 @@
+{
+  "title": "販売プロセス 業務フローチャート",
+  "sheetName": "販売P",
+  "page": {
+    "paperSize": "A3",
+    "orientation": "landscape",
+    "fitToPagesWide": 1,
+    "fitToPagesTall": 1
+  },
+  "style": {
+    "fontName": "Yu Gothic",
+    "fontSize": 10,
+    "lineColor": "000000",
+    "lineWeight": 0.75,
+    "fillColor": "FFFFFF",
+    "controlFillColor": "4BACC6"
+  },
+  "lanes": [
+    {
+      "id": "sales",
+      "label": "営業部"
+    },
+    {
+      "id": "warehouse",
+      "label": "倉庫"
+    },
+    {
+      "id": "accounting",
+      "label": "経理部"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "order",
+      "lane": "sales",
+      "type": "document",
+      "text": "注文書",
+      "x": 140,
+      "y": 120,
+      "w": 95,
+      "h": 50
+    },
+    {
+      "id": "review",
+      "lane": "sales",
+      "type": "process",
+      "text": "受注確認",
+      "x": 285,
+      "y": 120,
+      "w": 105,
+      "h": 42
+    },
+    {
+      "id": "ship",
+      "lane": "warehouse",
+      "type": "process",
+      "text": "出荷準備",
+      "x": 430,
+      "y": 245,
+      "w": 105,
+      "h": 42
+    },
+    {
+      "id": "record",
+      "lane": "accounting",
+      "type": "database",
+      "text": "販売管理システム",
+      "x": 575,
+      "y": 370,
+      "w": 115,
+      "h": 58
+    }
+  ],
+  "edges": [
+    {
+      "from": "order",
+      "to": "review",
+      "kind": "straight"
+    },
+    {
+      "from": "review",
+      "to": "ship",
+      "kind": "elbow"
+    },
+    {
+      "from": "ship",
+      "to": "record",
+      "kind": "elbow"
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "target": "review",
+      "dx": -24,
+      "dy": -28
+    }
+  ]
+}

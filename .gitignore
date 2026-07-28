@@ -1,0 +1,17 @@
+# Source workbooks and generated Excel files
+kijutsusho-material/
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+~$*
+
+# Generated and temporary output
+output/
+outputs/
+tmp/
+*.tmp
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
